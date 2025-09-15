@@ -1,0 +1,16 @@
+
+<div class="container">
+  <h1>Stupid Coahing</h1>
+
+  <div class="border-container">
+    <p><%= params[:question] %></p>
+    <p>-you</p>
+  </div>
+
+  <div class="border-container yellow">
+    <p><strong><%= @answer %></strong></p>
+    <p><em>-Your coach</em></p>
+  </div>
+
+  <%= link_to "Ask a new question", ask_path %>
+</div>
